@@ -1,0 +1,8 @@
+{
+  "appId": "com.redirectfour.app",
+  "appName": "Redirect Four",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
